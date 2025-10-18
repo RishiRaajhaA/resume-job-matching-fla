@@ -1,0 +1,9 @@
+# Core dependencies for FLA-based resume matching
+PyPDF2>=2.0.0          # PDF text extraction
+nltk>=3.8              # Natural language processing
+scikit-learn>=1.0      # Machine learning utilities
+pandas>=1.5.0          # Data manipulation
+numpy>=1.21.0          # Numerical computing
+
+# Optional: Web interface dependencies
+# Install separately with: pip install -r web_requirements.txt

@@ -1,0 +1,30 @@
+Job Description 1: Senior Software Engineer
+Company: FutureTech
+Location: San Francisco, CA
+Requirements:
+- Bachelor’s or Master’s degree in Computer Science or related field.
+- 5+ years of experience in software development.
+- Proficiency in Python and JavaScript.
+- Experience with cloud platforms (e.g., AWS, Azure).
+- Strong knowledge of machine learning frameworks like TensorFlow or PyTorch.
+- Ability to lead a team and manage projects.
+Responsibilities:
+- Design and develop scalable web applications.
+- Implement machine learning models for data-driven solutions.
+- Optimize system performance and ensure scalability.
+- Collaborate with product teams to define requirements.
+
+Job Description 2: Full-Stack Developer
+Company: Innovatech
+Location: Remote
+Requirements:
+- Bachelor’s degree in Computer Science, Software Engineering, or equivalent.
+- 3+ years of experience in full-stack development.
+- Expertise in JavaScript, React, and Node.js.
+- Familiarity with REST API development and CI/CD pipelines.
+- Knowledge of Docker and cloud services.
+Responsibilities:
+- Build and maintain web applications using React and Node.js.
+- Develop and integrate REST APIs.
+- Ensure code quality through automated testing and CI/CD.
+- Work with cross-functional teams to deliver features.
